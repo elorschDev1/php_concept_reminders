@@ -21,7 +21,6 @@ public function withdraw($amount){
 }
 }
 
-
 $checkingAccount=new CheckingAccount(28000,14000);
 echo $checkingAccount->withdraw(2500);
 ?>
